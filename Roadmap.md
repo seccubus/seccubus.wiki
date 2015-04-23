@@ -1,6 +1,6 @@
 # 0. May 25 - GUI rewrite in Anglular/Luxiflux ready
 
-# 1. Run and schedule scans from Web UI. Rescan specific targets in one click.
+# 1. [Run and schedule scans from Web UI. Rescan specific targets in one click.]
 
 # 2. Handle errors properly: a failed or incomplete scan should be clearly visible in the UI
 
