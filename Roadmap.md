@@ -36,3 +36,5 @@ mini-dashboard?
 # 9. Reporting and exporting reports
 
 # 10. Assigning host/asset values and simple threat analysis
+
+# 11. Add scanner UI wizard, pre-populate scanners with locally available ones.
