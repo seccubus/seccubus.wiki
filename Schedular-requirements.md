@@ -1,14 +1,39 @@
-# Technical requirements for scan queue manager
+Requirements for Scheduler
+==========================
 
-## Database changes:
+Front end
+---------
+* There is a screen to manage scans which is accesible to adimistrators.
+* That screen you can schedule scans with a resolution of minute
+* Wildcard values are allowed for:
+  - Hour
+  - Day
+  - Weekday
+  - Month
+* It should be possible to schedule scans on the xth monday,tu,we,th,etc of the month
+* Scans can be scanned as a one off or as a reoccuring scan
+* It should be possible to see the scanning agenda for the coming month
+* It should be possible to limit a scan to a certain scanner machine
+* Should support priorities
+  - Lazy: somewhere after this time if not otherwise busy
+  - Normal
+  - High: should be picked up first even if other jobs are queued
+
+* It should be possible to schedule a scan to run once now.
+
+Back end
+--------
+
+### Database changes:
 add "status" and "message" field to runs table
-change current "timestamp" to 3: "queued_time", "start_time" and "end_time"
+current "timestamp" field is when the scan started execution
+2 additional fields: "queued_time", "end_time"
 maybe: add pid and priority
-add "preferred run window" spec to scans
 
-status is enum, and may be: queued, running, completed, cancelled, stopped, failed, stalled, crashed
+New table queue which shows which scans are queued for execution or currently running.
 
-## Queue manager API should implement following calls:
+
+### Queue manager API should implement following calls:
 
 1. enqueue scanner job with parameters similar to bin/do-scan (workplace and scan) and priority ("lazy", "normal" and "high")
 2. list current queue entries
@@ -26,7 +51,10 @@ If there is enough resources and we are within "preferred scanning window" (time
 (NB: we may have a vast distributed system with different scanning windows across the locations. thus, preferred scanning window should probably be a scan property (and do we need to add it to asset info as well?))
 2. Cancelling scans
 3. Checking scans health status in background
+4. Should support having more than one executor at the same time (host name is identifier)
 
+Other
+-----
 When a scan is being run, it changes status from "queued" to "running".
 "running" scan may become either "completed", "stopped" (the same thing as cancelled, but for scan that already has beein started), "failed" (scan script returned failure status), "stalled" (did not show any activity within defined timeout and killed), "crashed" (the scan process disappeared without gracefully failing).
 
