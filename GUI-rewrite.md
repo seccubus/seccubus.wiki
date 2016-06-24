@@ -1,9 +1,9 @@
 Specification for GUI rewrite
 =============================
 
-Status: Need decision on specs and estimate from Petr
-Estimate from Petr: ?
-Milestone: [New GUI](https://github.com/schubergphilis/Seccubus_v2/milestones/New%20gui)
+* Status: Need decision on specs and estimate from Petr
+* Estimate from Petr: ?
+* Milestone: [New GUI](https://github.com/schubergphilis/Seccubus_v2/milestones/New%20gui)
 
 Why?
 ----
