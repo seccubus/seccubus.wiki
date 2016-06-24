@@ -3,6 +3,7 @@ Jira TIcket from Issue specification
 
 * Status: proposal
 * Estimate: ?
+* Milestone: [here](https://github.com/schubergphilis/Seccubus_v2/milestones/Create%20a%20Jira%20ticket%20from%20an%20issue)
 
 Front end
 ---------
