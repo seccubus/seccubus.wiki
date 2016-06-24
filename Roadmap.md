@@ -1,7 +1,7 @@
 Current roadmap looks like this:
 
 
-1.  GUI rewrite in Anglular/Luxiflux
+1.  [GUI rewrite] in Anglular/Luxiflux
 
 # 1. Run and schedule scans from Web UI. Rescan specific targets in one click.
 
