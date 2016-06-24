@@ -1,6 +1,9 @@
 Requirements for Scheduler
 ==========================
 
+Current status: awaiting estimation / agreement on specs
+Current estimate from Petr: xxx hrs
+
 Front end
 ---------
 * There is a screen to manage scans which is accesible to adimistrators.
