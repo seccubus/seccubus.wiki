@@ -32,3 +32,4 @@ Non functions
 -------------
 * Should have unit tests that can be run using Travis CI
 * Should be able to pack for inclusion in distros
+* After the first two screens are created (manage workspaces/scans) I want to have a meeting to see if it is in line with expectations/framework use.
