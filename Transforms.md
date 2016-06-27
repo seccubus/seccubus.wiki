@@ -31,3 +31,8 @@ On the front end we will need a screen to manage transforms (CRUD).
 
 * Notifications screen to be edited/changed to allow transforms to run pre/post scan
 * Allow transforms to be run manually from the runs screen?
+
+Back end
+--------
+Run scan API call needs to be extended to run a transform before or after a scan
+An API needs to be created to run a scan.
